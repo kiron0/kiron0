@@ -20,7 +20,13 @@
 </p>
 
 <p align="center">
-  <a href="https://faah.js.org/video/faah-demo.mp4"><img src="assets/faah-tutorial-opening.webp" width="720" alt="Watch the Faah tutorial, starting with Faah in the VS Code status bar"></a>
+  <a href="https://faah.js.org/video/faah-demo.mp4"><img src="assets/faah-tutorial-opening.webp" width="720" alt="Watch the Faah tutorial. Faah title card with the tagline Hear your code break."></a>
+</p>
+
+<p align="center">
+  <a href="https://faah.js.org/video/faah-demo.mp4#t=9"><img src="assets/faah-tutorial-status-bar.webp" width="28%" alt="Faah in the VS Code status bar at 0:09"></a>
+  <a href="https://faah.js.org/video/faah-demo.mp4#t=15"><img src="assets/faah-tutorial-editor-alert.webp" width="28%" alt="Faah alerts on an editor error at 0:15"></a>
+  <a href="https://faah.js.org/video/faah-demo.mp4#t=24"><img src="assets/faah-tutorial-terminal-alert.webp" width="28%" alt="Faah alerts on a failed terminal command at 0:24"></a>
 </p>
 
 ## Apps
@@ -32,7 +38,7 @@
 
 <p>
   <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-editor.webp" width="49%" alt="GraphViz editor showing an edge list beside a force-directed graph"></a>
-  <a href="https://orbis.kiron.dev"><img src="assets/orbis-string-art.webp" width="49%" alt="Orbis string art with layered cyan and violet lines"></a>
+  <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-directed.webp" width="49%" alt="GraphViz editor in directed mode, with arrows on the edges"></a>
 </p>
 
 ### Desktop apps
