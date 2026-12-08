@@ -4,7 +4,32 @@
 
 [Portfolio](https://kiron.dev) · [Hire me](https://kiron.dev/hire-me) · [LinkedIn](https://www.linkedin.com/in/toufiq-hasan-kiron/) · [Email](mailto:hello@kiron.dev) · [X](https://x.com/hashtagkiron)
 
-## Featured apps
+<p align="center">
+  <a href="https://faah.js.org"><img src="assets/faah-icon.webp" width="120" height="120" alt="Faah mascot wearing headphones"></a>
+</p>
+
+<h2 align="center">Faah · Sound alerts for developers</h2>
+
+<p align="center">Hear when a terminal command fails or your editor reports an error.</p>
+
+<p align="center">
+  <strong><a href="https://marketplace.visualstudio.com/items?itemName=thk.faah">85,000+ VS Code installs</a> · <a href="https://open-vsx.org/extension/thk/faah">19,000+ Open VSX downloads</a></strong><br>
+  <a href="https://github.com/kiron0/faah/stargazers">20 GitHub stars</a> · <a href="https://github.com/kiron0/faah/forks">4 forks</a>
+</p>
+
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=thk.faah">Install for VS Code</a> ·
+  <a href="https://github.com/kiron0/faah">Source code</a> ·
+  <a href="https://faah.js.org/video/faah-demo.mp4">Watch the demo</a>
+</p>
+
+<p align="center">
+  <a href="https://faah.js.org/video/faah-demo.mp4"><img src="assets/faah-demo-poster.webp" width="720" alt="Watch Faah’s demo showing an editor diagnostic and a sound notification"></a>
+</p>
+
+## Apps
+
+### Web apps
 
 - **[GraphViz](https://github.com/kiron0/graphviz)** — Draw a graph or paste an edge list, drag nodes in a force-directed layout, and export the result. [Open the graph editor](https://graph.kiron.dev/editor)
 - **[Orbis](https://github.com/kiron0/orbis)** — Make mathematical string art in real time by changing the points, multiplier, and colors. [Open the string-art generator](https://orbis.kiron.dev)
@@ -13,14 +38,6 @@
   <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-editor.webp" width="49%" alt="GraphViz editor showing an edge list beside a force-directed graph"></a>
   <a href="https://orbis.kiron.dev"><img src="assets/orbis-string-art.webp" width="49%" alt="Orbis string art with layered cyan and violet lines"></a>
 </p>
-
-## More apps
-
-### Web apps
-
-- **[Shortiify](https://github.com/kiron0/shortiify)** — Turns long URLs into short, shareable links. [Try Shortiify](https://dot.kiron.dev)
-- **[DevKit](https://github.com/kiron0/devkit)** — A browser-based collection of everyday developer utilities. [Open DevKit](https://devkit.kiron.dev)
-- **[Codecup Compiler](https://github.com/kironix/codecup-compiler)** — A browser playground for HTML, CSS, and JavaScript. [Open Codecup Compiler](https://cc.kiron.dev)
 
 ### Desktop apps
 
@@ -40,16 +57,8 @@
 
 ### Editor and browser extensions
 
-- **[Faah](https://github.com/kiron0/faah)** — Plays a sound when a terminal command fails or your editor reports an error. [85,000+ VS Code installs](https://marketplace.visualstudio.com/items?itemName=thk.faah) · [19,000+ Open VSX downloads](https://open-vsx.org/extension/thk/faah) · [20 GitHub stars](https://github.com/kiron0/faah/stargazers) · [4 forks](https://github.com/kiron0/faah/forks)
 - **[ShieldX](https://github.com/kiron0/shieldx)** — Scans installed VS Code extensions for risky permissions and suspicious behavior. [ShieldX website](https://shieldx.js.org)
 - **[Fillo](https://github.com/kiron0/fillo)** — Helps you review, reuse, and fill Google Forms answers. [Fillo website](https://fillo.kiron.dev)
-
-<details>
-<summary>See Faah in action</summary>
-
-[![Faah detects a failed test in the VS Code terminal](assets/faah-terminal-alert.webp)](https://faah.js.org)
-
-</details>
 
 ### Command-line tools
 
