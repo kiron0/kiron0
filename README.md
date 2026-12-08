@@ -1,79 +1,55 @@
-![](https://raw.githubusercontent.com/halfrost/halfrost/master/icons/header_.png)
+# Toufiq Hasan Kiron
 
-## <p align="center">Hello, I'm Toufiq Hasan Kiron - aka <a href="https://toufiqhasankiron.com" target="_blank">Kiron</a>  <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" alt="hi"></p>
-<br/>
+**Full-stack developer in Bangladesh.** I build developer tools, macOS apps, and web products. Most of my work is in TypeScript and Next.js, with Swift for native Mac apps and Rust for desktop tools.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kiron0&label=Kiron's%20Profile%20Views&style=flat"/> </p>
+[Portfolio](https://kiron.dev) · [Hire me](https://kiron.dev/hire-me) · [LinkedIn](https://www.linkedin.com/in/toufiq-hasan-kiron/) · [Email](mailto:hello@kiron.dev) · [X](https://x.com/hashtagkiron)
 
-![Age](https://img.shields.io/badge/age-19-blueviolet)
-![Focus](https://img.shields.io/badge/focus-FullStack-critical)
-![Living](https://img.shields.io/badge/living-Bogura-ff69b4)
-![Projects](https://img.shields.io/badge/projects-13-important)
+## Keyli for macOS
 
-<br/>
+Keyli puts a keyboard in the menu bar. Click a key and it types into the app you’re already using, without taking focus.
 
-## 🏋 About Me
+[![Keyli’s on-screen keyboard typing into a TextEdit window](assets/keyli-spotlight.webp)](https://keyli.kiron.dev)
 
-```javascript
-const kiron = {
-    pronouns: "he" | "him",
-    code: [Javascript, HTML, CSS, React],
-    askMeAbout: ["web dev", "tech", "crypto", "music", "coffee"],
-    technologies: {
-        frontEnd: {
-            css: ["bootstrap", "tailwind"]
-        },
-        backEnd: {
-            js: ["firebase", "node", "mongodb", "express"]
-        }        
-    }
-};
-```
-<br/>
+[Source code](https://github.com/kiron0/keyli) · [Latest release](https://github.com/kiron0/keyli/releases/latest)
 
-## 🚀 DevCard
-<a href="https://app.daily.dev/toufiqhasankiron"><img src="https://api.daily.dev/devcards/v2/7OmxDGxTdubghpGqzUCuR.png?type=wide&r=8bl" width="652" alt="Toufiq Hasan Kiron's Dev Card"/></a>
-  
-<br /> 
+## Recent projects
 
-## 🏆 Github Status
+### Desktop apps
 
-<img  src="https://github-readme-stats.vercel.app/api?username=kiron0&show_icons=true&theme=radical" width="45%" align="right" >
-<img  src="https://github-readme-streak-stats.herokuapp.com/?user=kiron0&theme=radical" width="45%" >
+- **[AltFlip](https://github.com/kiron0/altflip)** — Switches between AI coding accounts and tracks usage from the menu bar.
+- **[Hopilo](https://github.com/kiron0/hopilo)** — Gathers AI chat sessions and their files so you can carry context into another AI tool. [Hopilo website](https://hopilo.kiron.dev)
+- **[QuitX](https://github.com/kiron0/quitx)** — Quits and force-quits running macOS apps from the menu bar. [QuitX website](https://quitx.kiron.dev)
 
-<p align = "center">
- <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=kiron0&count_private=true&show_icons=true&theme=radical">
-</p>
+### Developer tools
 
-<br />
+- **[Swipr](https://github.com/kiron0/swipr)** — Audits local storage and helps you plan cleanup with an AI agent.
+- **[NukeCache](https://github.com/kiron0/nukecache)** — Finds, inspects, and clears development caches. [NukeCache website](https://nukecache.js.org)
+- **[ShieldX](https://github.com/kiron0/shieldx)** — Scans installed VS Code extensions for risky permissions and suspicious behavior. [ShieldX website](https://shieldx.js.org)
 
-## 🎀 Favourite Stack
+### Web and browser tools
 
-<div align="left">
+- **[Fillo](https://github.com/kiron0/fillo)** — Helps you review, reuse, and fill Google Forms answers. [Fillo website](https://fillo.kiron.dev)
+- **[next-pwa-auto](https://github.com/kiron0/next-pwa-auto)** — Turns a Next.js app into a progressive web app with minimal setup. [next-pwa-auto website](https://npwa.js.org)
 
-<img alt="React.js" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img alt="Redux" src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
-<img alt="TailwindCSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-<img alt="Next.js" src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-<img alt="Express.js" src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"/>
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+<details>
+<summary>More projects</summary>
 
-</div>
+**Developer tools**
 
-<br />
+- [Faah](https://github.com/kiron0/faah) — Plays a sound when a terminal command fails or an editor reports an error. [Faah website](https://faah.js.org)
+- [Unreach](https://github.com/kiron0/unreach) — Finds unused dependencies, exports, files, and configs in a codebase. [Unreach website](https://unreach.js.org)
+- [Scafix](https://github.com/kiron0/scafix) — Scaffolds apps across multiple stacks with one CLI. [Scafix website](https://scafix.js.org)
+- [exvex](https://github.com/kiron0/exvex) — Runs, judges, and stress-tests competitive programming solutions locally. [exvex website](https://exvex.js.org)
+- [LocIO](https://github.com/kiron0/locio) — Counts files and lines of code with directory filters. [LocIO website](https://locio.js.org)
+- [vite-qr](https://github.com/kiron0/vite-qr) — Prints a QR code to open your Vite dev server on a phone. [vite-qr website](https://viteqr.js.org)
 
-<div align="center">
+**Web and browser tools**
 
-## Show some ❤️ by starring ⭐ some of the repositories!
+- [useKit](https://github.com/kiron0/usekit) — React hooks you can copy into your project with the uselab CLI. [useKit website](https://usekit.kiron.dev)
+- [DevKit](https://github.com/kiron0/devkit) — A browser-based collection of everyday developer utilities. [DevKit website](https://devkit.kiron.dev)
+- [Favium](https://github.com/kiron0/favium) — Generates favicons from a browser canvas or an image file. [Favium website](https://favium.js.org)
+- [Codecup Compiler](https://github.com/kironix/codecup-compiler) — A browser playground for HTML, CSS, and JavaScript. [Codecup Compiler website](https://cc.kiron.dev)
 
-[<img src="https://img.shields.io/badge/Portfolio-%23000000.svg?&style=for-the-badge&logo=react&logoColor=61DAFB">](https://toufiqhasankiron.com)
-[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">](https://mail.google.com/mail/?view=cm&fs=1&to=hello@toufiqhasankiron.com)
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/toufiq-hasan-kiron/)
-[<img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white">](https://kiron0.medium.com/)
-[<img src="https://img.shields.io/badge/facebook-%231877F2.svg?&style=for-the-badge&logo=facebook&logoColor=white">](https://facebook.com/toufiqhasankiron)
-[<img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white">](https://instagram.com/toufiq_hasan_kiron)
+</details>
 
-</div>
-
-![](https://i.imgur.com/IuzIC2j.png)
+[Browse all public repositories](https://github.com/kiron0?tab=repositories&type=source) · [Client and team projects at kironix](https://github.com/kironix)
