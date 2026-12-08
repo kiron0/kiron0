@@ -1,29 +1,29 @@
-# Toufiq Hasan Kiron
+<h1 align="center">Toufiq Hasan Kiron</h1>
 
-**Full-stack developer in Bangladesh.** I build interactive web apps, macOS apps, and developer tools. Most of my work is in TypeScript and Next.js, with Swift for native Mac apps and Rust for desktop tools.
+<p align="center"><strong>Full-stack developer in Bangladesh.</strong> I build interactive web apps, macOS apps, and developer tools. Most of my work is in TypeScript and Next.js, with Swift for native Mac apps and Rust for desktop tools.</p>
 
-[Portfolio](https://kiron.dev) · [Hire me](https://kiron.dev/hire-me) · [LinkedIn](https://www.linkedin.com/in/toufiq-hasan-kiron/) · [Email](mailto:hello@kiron.dev) · [X](https://x.com/hashtagkiron)
+<p align="center"><a href="https://kiron.dev">Portfolio</a> · <a href="https://kiron.dev/hire-me">Hire me</a> · <a href="https://www.linkedin.com/in/toufiq-hasan-kiron/">LinkedIn</a> · <a href="mailto:hello@kiron.dev">Email</a> · <a href="https://x.com/hashtagkiron">X</a></p>
 
-<h2 align="center">Faah · Sound alerts for developers</h2>
+<h2>Faah · Sound alerts for developers</h2>
 
-<p align="center">Hear when a terminal command fails or your editor reports an error.</p>
+<p>Hear when a terminal command fails or your editor reports an error.</p>
 
-<p align="center">
+<p>
   <strong><a href="https://marketplace.visualstudio.com/items?itemName=thk.faah">85,000+ VS Code installs</a> · <a href="https://open-vsx.org/extension/thk/faah">19,000+ Open VSX downloads</a></strong><br>
   <a href="https://github.com/kiron0/faah/stargazers">20 GitHub stars</a> · <a href="https://github.com/kiron0/faah/forks">4 forks</a>
 </p>
 
-<p align="center">
+<p>
   <a href="https://marketplace.visualstudio.com/items?itemName=thk.faah">Install for VS Code</a> ·
   <a href="https://github.com/kiron0/faah">Source code</a> ·
   <a href="https://faah.js.org/video/faah-demo.mp4">Watch the demo</a>
 </p>
 
-<p align="center">
+<p>
   <a href="https://faah.js.org/video/faah-demo.mp4"><img src="assets/faah-tutorial-opening.webp" width="720" alt="Watch the Faah tutorial. Faah title card with the tagline Hear your code break."></a>
 </p>
 
-<p align="center">
+<p>
   <a href="https://faah.js.org/video/faah-demo.mp4#t=9"><img src="assets/faah-tutorial-status-bar.webp" width="28%" alt="Faah in the VS Code status bar at 0:09"></a>
   <a href="https://faah.js.org/video/faah-demo.mp4#t=15"><img src="assets/faah-tutorial-editor-alert.webp" width="28%" alt="Faah alerts on an editor error at 0:15"></a>
   <a href="https://faah.js.org/video/faah-demo.mp4#t=24"><img src="assets/faah-tutorial-terminal-alert.webp" width="28%" alt="Faah alerts on a failed terminal command at 0:24"></a>
