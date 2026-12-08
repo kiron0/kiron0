@@ -36,7 +36,7 @@
 - **[GraphViz](https://github.com/kiron0/graphviz)** — Draw a graph or paste an edge list, drag nodes in a force-directed layout, and export the result. [Open the graph editor](https://graph.kiron.dev/editor)
 
   <p>
-    <a href="https://graph.kiron.dev"><img src="assets/graphviz-og.webp" width="32%" alt="GraphViz Open Graph preview with the THK signature"></a>
+    <a href="https://graph.kiron.dev"><img src="assets/graphviz-og.png" width="32%" alt="GraphViz Open Graph preview showing its brand and weighted graph editor"></a>
     <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-editor.webp" width="32%" alt="GraphViz editor showing an edge list beside a force-directed graph"></a>
     <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-directed.webp" width="32%" alt="GraphViz editor in directed mode, with arrows on the edges"></a>
   </p>
