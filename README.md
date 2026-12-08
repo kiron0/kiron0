@@ -8,7 +8,7 @@
 
 Faah plays a sound when a terminal command fails or your editor reports an error.
 
-**[19,000+ Open VSX downloads](https://open-vsx.org/extension/thk/faah) · [20 GitHub stars](https://github.com/kiron0/faah/stargazers) · [4 forks](https://github.com/kiron0/faah/forks)**
+**[85,000+ VS Code installs](https://marketplace.visualstudio.com/items?itemName=thk.faah) · [19,000+ Open VSX downloads](https://open-vsx.org/extension/thk/faah) · [20 GitHub stars](https://github.com/kiron0/faah/stargazers) · [4 forks](https://github.com/kiron0/faah/forks)**
 
 [Install for VS Code](https://marketplace.visualstudio.com/items?itemName=thk.faah) · [Terminal CLI](https://www.npmjs.com/package/faahh) · [Source code](https://github.com/kiron0/faah)
 
@@ -25,7 +25,7 @@ Faah plays a sound when a terminal command fails or your editor reports an error
 
 ### Web and browser tools
 
-- **[Gadgets Emporium](https://github.com/kiron0/gadgets_emporium)** — A full-stack React storefront and product management dashboard. [Live site](https://gadgets-emporium.web.app)
+- **[Shortiify](https://github.com/kiron0/shortiify)** — Turns long URLs into short, shareable links. [Try Shortiify](https://dot.kiron.dev)
 - **[ZipBD API](https://github.com/kiron0/zipbd-server)** — Postal code data for all 64 districts of Bangladesh.
 - **[useKit](https://github.com/kiron0/usekit)** — React hooks you can copy into your project with the uselab CLI. [useKit website](https://usekit.kiron.dev)
 - **[Fillo](https://github.com/kiron0/fillo)** — Helps you review, reuse, and fill Google Forms answers. [Fillo website](https://fillo.kiron.dev)
