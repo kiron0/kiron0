@@ -37,8 +37,9 @@
 - **[Orbis](https://github.com/kiron0/orbis)** — Make mathematical string art in real time by changing the points, multiplier, and colors. [Open the string-art generator](https://orbis.kiron.dev)
 
 <p>
-  <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-editor.webp" width="49%" alt="GraphViz editor showing an edge list beside a force-directed graph"></a>
-  <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-directed.webp" width="49%" alt="GraphViz editor in directed mode, with arrows on the edges"></a>
+  <a href="https://graph.kiron.dev"><img src="assets/graphviz-og.webp" width="32%" alt="GraphViz Open Graph preview with the THK signature"></a>
+  <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-editor.webp" width="32%" alt="GraphViz editor showing an edge list beside a force-directed graph"></a>
+  <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-directed.webp" width="32%" alt="GraphViz editor in directed mode, with arrows on the edges"></a>
 </p>
 
 ### Desktop apps
