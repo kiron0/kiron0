@@ -34,27 +34,29 @@
 ### Web apps
 
 - **[GraphViz](https://github.com/kiron0/graphviz)** — Draw a graph or paste an edge list, drag nodes in a force-directed layout, and export the result. [Open the graph editor](https://graph.kiron.dev/editor)
-- **[Orbis](https://github.com/kiron0/orbis)** — Make mathematical string art in real time by changing the points, multiplier, and colors. [Open the string-art generator](https://orbis.kiron.dev)
 
-<p>
-  <a href="https://graph.kiron.dev"><img src="assets/graphviz-og.webp" width="32%" alt="GraphViz Open Graph preview with the THK signature"></a>
-  <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-editor.webp" width="32%" alt="GraphViz editor showing an edge list beside a force-directed graph"></a>
-  <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-directed.webp" width="32%" alt="GraphViz editor in directed mode, with arrows on the edges"></a>
-</p>
+  <p>
+    <a href="https://graph.kiron.dev"><img src="assets/graphviz-og.webp" width="32%" alt="GraphViz Open Graph preview with the THK signature"></a>
+    <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-editor.webp" width="32%" alt="GraphViz editor showing an edge list beside a force-directed graph"></a>
+    <a href="https://graph.kiron.dev/editor"><img src="assets/graphviz-directed.webp" width="32%" alt="GraphViz editor in directed mode, with arrows on the edges"></a>
+  </p>
+
+- **[Orbis](https://github.com/kiron0/orbis)** — Make mathematical string art in real time by changing the points, multiplier, and colors. [Open the string-art generator](https://orbis.kiron.dev)
 
 ### Desktop apps
 
 - **[Hopilo](https://github.com/kiron0/hopilo)** — Gathers AI chat sessions and files so you can carry context into another AI tool. [Hopilo website](https://hopilo.kiron.dev)
 - **[Keyli](https://github.com/kiron0/keyli)** — A menu bar keyboard that types into the active app without taking focus. [Latest Keyli release](https://github.com/kiron0/keyli/releases/latest)
+
+  <details>
+  <summary>See Keyli in action</summary>
+
+  [![Keyli’s on-screen keyboard typing into a TextEdit window](assets/keyli-spotlight.webp)](https://keyli.kiron.dev)
+
+  </details>
+
 - **[QuitX](https://github.com/kiron0/quitx)** — Quits and force-quits running macOS apps from the menu bar. [QuitX website](https://quitx.kiron.dev)
 - **[AltFlip](https://github.com/kiron0/altflip)** — Switches between AI coding accounts and tracks usage from the menu bar.
-
-<details>
-<summary>See Keyli in action</summary>
-
-[![Keyli’s on-screen keyboard typing into a TextEdit window](assets/keyli-spotlight.webp)](https://keyli.kiron.dev)
-
-</details>
 
 ## Developer projects
 
