@@ -4,10 +4,6 @@
 
 [Portfolio](https://kiron.dev) · [Hire me](https://kiron.dev/hire-me) · [LinkedIn](https://www.linkedin.com/in/toufiq-hasan-kiron/) · [Email](mailto:hello@kiron.dev) · [X](https://x.com/hashtagkiron)
 
-<p align="center">
-  <a href="https://faah.js.org"><img src="assets/faah-icon.webp" width="120" height="120" alt="Faah mascot wearing headphones"></a>
-</p>
-
 <h2 align="center">Faah · Sound alerts for developers</h2>
 
 <p align="center">Hear when a terminal command fails or your editor reports an error.</p>
@@ -24,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://faah.js.org/video/faah-demo.mp4"><img src="assets/faah-demo-poster.webp" width="720" alt="Watch Faah’s demo showing an editor diagnostic and a sound notification"></a>
+  <a href="https://faah.js.org/video/faah-demo.mp4"><img src="assets/faah-tutorial-opening.webp" width="720" alt="Watch the Faah tutorial, starting with Faah in the VS Code status bar"></a>
 </p>
 
 ## Apps
