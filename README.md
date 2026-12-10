@@ -1,4 +1,6 @@
-<h1 align="center">Toufiq Hasan Kiron</h1>
+![](https://raw.githubusercontent.com/halfrost/halfrost/master/icons/header_.png)
+
+## <p align="center">Hello, I'm Toufiq Hasan Kiron - aka <a href="https://kiron.dev" target="_blank">Kiron</a>  <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" alt="hi"></p>
 
 <p align="center"><strong>Full-stack developer in Bangladesh.</strong> I build interactive web apps, macOS apps, and developer tools. Most of my work is in TypeScript and Next.js, with Swift for native Mac apps and Rust for desktop tools.</p>
 
@@ -87,3 +89,7 @@
 - **[Swipr](https://github.com/kiron0/swipr)** — Audits local storage and helps you plan cleanup with an AI agent.
 
 [Browse all public repositories](https://github.com/kiron0?tab=repositories&type=source) · [Client and team projects at kironix](https://github.com/kironix)
+
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=kiron0&label=Kiron's%20Profile%20Views&style=flat"/> </p>
+
+![](https://i.imgur.com/IuzIC2j.png)
