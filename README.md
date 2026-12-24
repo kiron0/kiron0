@@ -79,10 +79,9 @@
 ### Libraries, plugins, and APIs
 
 - **[useKit](https://github.com/kiron0/usekit)** — React hooks you can copy into your project with the uselab CLI. [useKit website](https://usekit.kiron.dev)
-- **[next-pwa-auto](https://github.com/kiron0/next-pwa-auto)** — Turns a Next.js app into a progressive web app with minimal setup. [next-pwa-auto website](https://npwa.js.org)
 - **[vite-qr](https://github.com/kiron0/vite-qr)** — Prints a QR code to open your Vite dev server on a phone. [vite-qr website](https://viteqr.js.org)
 - **[Favium](https://github.com/kiron0/favium)** — Generates favicons from a browser canvas or an image file. [Favium website](https://favium.js.org)
-- **[ZipBD API](https://github.com/kiron0/zipbd-server)** — Postal code data for all 64 districts of Bangladesh.
+- **[ZipBD API](https://github.com/kiron0/zipbd-api)** — Postal code data for all 64 districts of Bangladesh.
 
 ### Agent skills
 
